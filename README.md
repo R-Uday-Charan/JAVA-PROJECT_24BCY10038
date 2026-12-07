@@ -42,7 +42,7 @@ No external libraries or Maven dependencies needed.
 ## Project Structure
 
 ```
-JAVA-PROJECT_24BCY10110/
+JAVA-PROJECT_24BCY10038/
 ├── edu/ccrm/domain/
 │   ├── Student.java        # Student model (regNo, name, email)
 │   ├── StudentName.java    # Name split into given + family parts
@@ -65,8 +65,8 @@ JAVA-PROJECT_24BCY10110/
 Clone the repo:
 
 ```
-git clone https://github.com/R-Uday-Charan/JAVA-PROJECT_24BCY10110.git
-cd JAVA-PROJECT_24BCY10110
+git clone https://github.com/R-Uday-Charan/JAVA-PROJECT_24BCY10038.git
+cd JAVA-PROJECT_24BCY10038
 ```
 
 ---
